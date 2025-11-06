@@ -1,0 +1,29 @@
+[
+  {
+    "isbn": "9780545010221",
+    "title": "Harry Potter and the Deathly Hallows",
+    "author": "J.K. Rowling",
+    "reviews": {
+      "user1": "An epic conclusion to the series!",
+      "user2": "Loved the magic and adventure."
+    }
+  },
+  {
+    "isbn": "9789710420683",
+    "title": "El Filibusterismo",
+    "author": "José Rizal",
+    "reviews": {
+      "user3": "A powerful and thought-provoking novel.",
+      "user4": "A must-read for understanding Philippine history."
+    }
+  },
+  {
+    "isbn": "9780810993136",
+    "title": "Diary of a Wimpy Kid",
+    "author": "Jeff Kinney",
+    "reviews": {
+      "user5": "Hilarious and relatable for kids.",
+      "user6": "My kids couldn't put it down!"
+    }
+  }
+]
